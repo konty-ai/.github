@@ -1,12 +1,15 @@
-## Hi there 👋
+<p align="center">
+  <a href="https://konty.ai"><img src="konty-logo.svg" alt="Konty" width="96" height="96"></a>
+</p>
 
-<!--
+<h1 align="center">Konty</h1>
 
-**Here are some ideas to get you started:**
+<p align="center"><strong>A helpful assistant for you and your family.</strong></p>
 
-🙋‍♀️ A short introduction - what is your organization all about?
-🌈 Contribution guidelines - how can the community get involved?
-👩‍💻 Useful resources - where can the community find your docs? Is there anything else the community should know?
-🍿 Fun facts - what does your team eat for breakfast?
-🧙 Remember, you can do mighty things with the power of [Markdown](https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
--->
+Konty is a personal AI assistant for you and your family. You message it, it
+keeps going in the cloud and texts you first, and it asks before it acts.
+
+- **Website:** [konty.ai](https://konty.ai)
+- **Help:** [docs.konty.ai](https://docs.konty.ai)
+- **Sign in:** [web.konty.ai](https://web.konty.ai)
+- **Contact:** [hello@konty.ai](mailto:hello@konty.ai)
